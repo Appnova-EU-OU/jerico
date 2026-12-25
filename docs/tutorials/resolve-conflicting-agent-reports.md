@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 14 preview](../media/tutorials/14-resolve-conflicting-agent-reports.webp)](../media/tutorials/14-resolve-conflicting-agent-reports.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/14-resolve-conflicting-agent-reports.mp4)** · 0:18 · Official short recording
+https://github.com/user-attachments/assets/305a6b1b-f0f2-4c9a-bff7-5b9aa73bfa9c
+
+**[Download original MP4](../media/tutorials/14-resolve-conflicting-agent-reports.mp4)** · 0:18 · Official short recording
 
 [EN captions](../media/tutorials/14-resolve-conflicting-agent-reports.en.vtt) · [TR captions](../media/tutorials/14-resolve-conflicting-agent-reports.tr.vtt)
 

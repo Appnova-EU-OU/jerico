@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 17 preview](../media/tutorials/17-control-ios-simulator.webp)](../media/tutorials/17-control-ios-simulator.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/17-control-ios-simulator.mp4)** · 0:18 · Recorded interactive demo
+https://github.com/user-attachments/assets/1ab2c0a6-a53f-4e06-9ef9-b7443774c8de
+
+**[Download original MP4](../media/tutorials/17-control-ios-simulator.mp4)** · 0:18 · Recorded interactive demo
 
 > Open the Simulator dock from Views on a macOS machine, swipe through a recorded photo gallery in both directions, and return to the terminal.
 

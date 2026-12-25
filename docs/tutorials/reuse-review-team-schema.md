@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 13 preview](../media/tutorials/13-reuse-review-team-schema.webp)](../media/tutorials/13-reuse-review-team-schema.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/13-reuse-review-team-schema.mp4)** · 0:34 · Recorded interactive demo
+https://github.com/user-attachments/assets/50c5fa0e-7d22-4ab9-a00a-72711663c970
+
+**[Download original MP4](../media/tutorials/13-reuse-review-team-schema.mp4)** · 0:34 · Recorded interactive demo
 
 > Save three clash workers and their models as a schema through Bridge MCP, then apply it from the Group menu to create a new team for another issue.
 
