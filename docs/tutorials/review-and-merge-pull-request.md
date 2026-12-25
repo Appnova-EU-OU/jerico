@@ -2,7 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-**[Watch the tutorial recording (MP4)](../media/tutorials/07-review-and-merge-pull-request.mp4)**
+[![Tutorial 07 preview](../media/tutorials/07-review-and-merge-pull-request.webp)](../media/tutorials/07-review-and-merge-pull-request.mp4)
+
+**[Watch / download the MP4](../media/tutorials/07-review-and-merge-pull-request.mp4)** · 0:52 · Recorded interactive demo
 
 > Verify the developer’s result, open a pull request with its regression test, have two agents review the same commit and approve the merge.
 

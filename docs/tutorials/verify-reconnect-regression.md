@@ -2,7 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-*Repository video is being prepared; the complete written tutorial is below.*
+[![Tutorial 10 preview](../media/tutorials/10-verify-reconnect-regression.webp)](../media/tutorials/10-verify-reconnect-regression.mp4)
+
+**[Watch / download the MP4](../media/tutorials/10-verify-reconnect-regression.mp4)** · 0:32 · Recorded interactive demo
 
 > Ask for three reconnects followed by a single event, follow the Codex worker in its worktree, and confirm that one event creates one Activity row.
 

@@ -2,9 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial recording preview](../media/tutorials/09-trace-code-with-codegraph.webp)](../media/tutorials/09-trace-code-with-codegraph.mp4)
+[![Tutorial 09 preview](../media/tutorials/09-trace-code-with-codegraph.webp)](../media/tutorials/09-trace-code-with-codegraph.mp4)
 
-**[Watch the tutorial recording (MP4)](../media/tutorials/09-trace-code-with-codegraph.mp4)**
+**[Watch / download the MP4](../media/tutorials/09-trace-code-with-codegraph.mp4)** · 0:14 · Official short recording
 
 [EN captions](../media/tutorials/09-trace-code-with-codegraph.en.vtt) · [TR captions](../media/tutorials/09-trace-code-with-codegraph.tr.vtt)
 

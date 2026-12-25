@@ -2,7 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-*Repository video is being prepared; the complete written tutorial is below.*
+[![Tutorial 06 preview](../media/tutorials/06-implement-the-agreed-fix.webp)](../media/tutorials/06-implement-the-agreed-fix.mp4)
+
+**[Watch / download the MP4](../media/tutorials/06-implement-the-agreed-fix.mp4)** · 1:19 · Recorded interactive demo
 
 > Close the investigation, let the Orchestrator assign the approved spec to an OpenCode developer, and follow the fix from failing test to passing handoff.
 

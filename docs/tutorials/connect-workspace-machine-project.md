@@ -2,7 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-*Repository video is being prepared; the complete written tutorial is below.*
+[![Tutorial 02 preview](../media/tutorials/02-connect-workspace-machine-project.webp)](../media/tutorials/02-connect-workspace-machine-project.mp4)
+
+**[Watch / download the MP4](../media/tutorials/02-connect-workspace-machine-project.mp4)** · 0:26 · Recorded interactive demo
 
 > Create a Jerico workspace, add the machine that runs your agents, pair it with the desktop app using a token, and choose the project folder agents work in.
 

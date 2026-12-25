@@ -2,9 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial recording preview](../media/tutorials/12-prioritize-jira-with-persona.webp)](../media/tutorials/12-prioritize-jira-with-persona.mp4)
+[![Tutorial 12 preview](../media/tutorials/12-prioritize-jira-with-persona.webp)](../media/tutorials/12-prioritize-jira-with-persona.mp4)
 
-**[Watch the tutorial recording (MP4)](../media/tutorials/12-prioritize-jira-with-persona.mp4)**
+**[Watch / download the MP4](../media/tutorials/12-prioritize-jira-with-persona.mp4)** · 0:20 · Official short recording
 
 [EN captions](../media/tutorials/12-prioritize-jira-with-persona.en.vtt) · [TR captions](../media/tutorials/12-prioritize-jira-with-persona.tr.vtt)
 

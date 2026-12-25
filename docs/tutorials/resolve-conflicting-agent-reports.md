@@ -2,9 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial recording preview](../media/tutorials/14-resolve-conflicting-agent-reports.webp)](../media/tutorials/14-resolve-conflicting-agent-reports.mp4)
+[![Tutorial 14 preview](../media/tutorials/14-resolve-conflicting-agent-reports.webp)](../media/tutorials/14-resolve-conflicting-agent-reports.mp4)
 
-**[Watch the tutorial recording (MP4)](../media/tutorials/14-resolve-conflicting-agent-reports.mp4)**
+**[Watch / download the MP4](../media/tutorials/14-resolve-conflicting-agent-reports.mp4)** · 0:18 · Official short recording
 
 [EN captions](../media/tutorials/14-resolve-conflicting-agent-reports.en.vtt) · [TR captions](../media/tutorials/14-resolve-conflicting-agent-reports.tr.vtt)
 

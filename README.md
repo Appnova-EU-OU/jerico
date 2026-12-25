@@ -8,6 +8,7 @@ Plan work, compare independent findings, approve decisions and ship verified cha
 <p align="center">
   <a href="https://github.com/Appnova-EU-OU/jerico/releases/latest"><strong>Download</strong></a> ·
   <a href="#quick-start">Quick start</a> ·
+  <a href="https://jerico.appnova.io">Open hosted app</a> ·
   <a href="docs/tutorials/README.md">17 tutorials</a> ·
   <a href="docs/client-reference.md">Technical reference</a> ·
   <a href="CONTRIBUTING.md">Contribute</a>
@@ -20,7 +21,7 @@ Plan work, compare independent findings, approve decisions and ship verified cha
 
 <p align="center">
   <a href="docs/media/jerico-brand-film.mp4"><img src="docs/media/jerico-brand-film.jpg" alt="Watch the 32-second Jerico vision film" width="700"></a><br>
-  <a href="docs/media/jerico-brand-film.mp4"><strong>Watch the 32-second vision film (MP4)</strong></a> · <a href="docs/media/CREDITS.md">Media credits</a>
+  <a href="docs/media/jerico-brand-film.mp4"><strong>Watch / download the 32-second vision film (MP4)</strong></a> · <a href="docs/media/CREDITS.md">Media credits</a>
 </p>
 <p align="center"><sub>Illustrative brand film, not live execution or an endorsement by any third party.</sub></p>
 
@@ -66,7 +67,7 @@ The Windows installer may display an unknown-publisher warning; inspect the rele
 
 ## 17 guided tutorials
 
-Read the complete step-by-step lessons here on GitHub, with accompanying recordings in the [tutorial library](docs/tutorials/README.md). These are recorded demonstrations of the hosted interface using an illustrative project (Orbit Studio), not live evidence of current execution.
+Read all 17 complete step-by-step lessons here on GitHub, with corresponding MP4 video files in the [tutorial library](docs/tutorials/README.md). These are recorded demonstrations of the hosted interface using an illustrative project (Orbit Studio), not live evidence of current execution.
 
 | Start here | Investigate, fix & review | Automate & scale |
 |---|---|---|
@@ -103,6 +104,8 @@ flowchart LR
 | [Inspect runtime](packages/inspect-runtime) | Apache-2.0 |
 | [Shared protocol](packages/shared) | Apache-2.0 |
 | [Desktop app](apps/desktop) | Apache-2.0 |
+
+<a name="build-and-run-from-source"></a>
 
 [Build from source and run tests](docs/client-reference.md#build-and-run-from-source) · [Exact licensing and trademarks](LICENSE.md) · [Contributing](CONTRIBUTING.md)
 

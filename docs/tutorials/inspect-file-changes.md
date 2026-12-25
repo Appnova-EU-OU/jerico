@@ -2,7 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-*Repository video is being prepared; the complete written tutorial is below.*
+[![Tutorial 04 preview](../media/tutorials/04-inspect-file-changes.webp)](../media/tutorials/04-inspect-file-changes.mp4)
+
+**[Watch / download the MP4](../media/tutorials/04-inspect-file-changes.mp4)** · 0:14 · Recorded interactive demo
 
 > Open Changes to review the files an agent edited, read the working-copy diff, compare the branch with main and check the new test.
 

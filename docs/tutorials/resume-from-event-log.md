@@ -2,9 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial recording preview](../media/tutorials/08-resume-from-event-log.webp)](../media/tutorials/08-resume-from-event-log.mp4)
+[![Tutorial 08 preview](../media/tutorials/08-resume-from-event-log.webp)](../media/tutorials/08-resume-from-event-log.mp4)
 
-**[Watch the tutorial recording (MP4)](../media/tutorials/08-resume-from-event-log.mp4)**
+**[Watch / download the MP4](../media/tutorials/08-resume-from-event-log.mp4)** · 0:12 · Official short recording
 
 [EN captions](../media/tutorials/08-resume-from-event-log.en.vtt) · [TR captions](../media/tutorials/08-resume-from-event-log.tr.vtt)
 

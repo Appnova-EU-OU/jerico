@@ -2,7 +2,9 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-*Repository video is being prepared; the complete written tutorial is below.*
+[![Tutorial 05 preview](../media/tutorials/05-orchestration-clash-compare-findings.webp)](../media/tutorials/05-orchestration-clash-compare-findings.mp4)
+
+**[Watch / download the MP4](../media/tutorials/05-orchestration-clash-compare-findings.mp4)** · 1:34 · Recorded interactive demo
 
 > Give three agents the same bug in separate worktrees, collect their independent reports, compare the evidence and agree on one fix.
 
