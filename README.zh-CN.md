@@ -318,7 +318,7 @@ flowchart LR
 
 连接包含敏感信息的工作区前，请阅读以下内容：
 
-- <a name="what-the-service-holds-back"></a>[服务端未开放的内容](docs/client-reference.md#what-the-service-holds-back) · <a name="what-the-local-agent-does"></a>[本地智能体的职责](docs/client-reference.md#what-the-local-agent-does).
+- <a name="what-the-service-holds-back"></a>[服务端会暂停哪些任务](docs/client-reference.md#what-the-service-holds-back) · <a name="what-the-local-agent-does"></a>[本地智能体的职责](docs/client-reference.md#what-the-local-agent-does).
 - <a name="what-the-agent-sends-and-reads"></a>[智能体发送和读取的内容](docs/client-reference.md#what-the-agent-sends-and-reads) · <a name="what-the-agent-sends-to-the-service"></a>[发送至服务端的数据](docs/client-reference.md#what-the-agent-sends-to-the-service).
 - <a name="permissions-and-sandboxing"></a>[权限与沙箱](docs/client-reference.md#permissions-and-sandboxing) · <a name="other-ai-tools-credentials"></a>[凭据使用](docs/client-reference.md#other-ai-tools-credentials) · [SECURITY.md](SECURITY.md).
 

@@ -46,7 +46,7 @@ Küçük yazılım ekiplerinin geleceği yalnızca daha fazla yapay zekâ termin
 
 <a name="agents"></a>
 
-Jerico, yüklü CLI’larını koordine eder: Claude Code, Codex, Antigravity, OpenCode, Qwen, Kimi, Forge, GitHub Copilot CLI, Aider, Ollama, standart shell ve isteğe bağlı Pi. Genellikle mevcut CLI oturumlarını kullanır; Pi için ayrı bir çalışma alanı oturumu gerekir. [Tam uyumluluk matrisi](docs/client-reference.md#agents).
+Jerico, yüklü CLI’larını koordine eder: Claude Code, Codex, Antigravity, OpenCode, Qwen, Kimi, Forge, GitHub Copilot CLI, Aider, Ollama, standart shell ve isteğe bağlı Pi. Genellikle mevcut CLI oturumlarını kullanır; Pi için çalışma alanına özgü ayrı bir oturum açma işlemi gerekir. [Tam uyumluluk matrisi](docs/client-reference.md#agents).
 
 Yukarıdaki iş akışları barındırılan hizmeti içerir. Açık kaynak istemcinin bağımsız olarak sunduğu özellikler değildir ve ajanların doğru sonuç üreteceğini garanti etmez.
 
@@ -75,7 +75,7 @@ Kurulumdan önce [izinler ve veri akışı açıklamasını](#permissions-and-sa
 
 | Platform | Masaüstü | Yerel ajan |
 |---|---|---|
-| macOS 12+ (Apple silicon / Intel) | İmzalı ve Apple tarafından onaylanmış (notarized) | Ön planda veya arka planda |
+| macOS 12+ (Apple silicon / Intel) | İmzalı ve Apple noter onayından geçmiş (notarized) | Ön planda veya arka planda |
 | Linux | — | npm üzerinden ön planda |
 | Windows 10 / 11 x64 | İmzasız yükleyici; sürüm macOS sürümünden daha geç çıkabilir | Pakete dahil arka plan işlemi |
 
@@ -318,7 +318,7 @@ Yerel ajan, bir sandbox olmadan kullanıcı hesabınla çalışır. Barındırı
 
 Hassas çalışma alanlarını bağlamadan önce bunları oku:
 
-- <a name="what-the-service-holds-back"></a>[Hizmetin erişimi sınırladığı işlemler](docs/client-reference.md#what-the-service-holds-back) · <a name="what-the-local-agent-does"></a>[Yerel ajanın yaptığı işlemler](docs/client-reference.md#what-the-local-agent-does).
+- <a name="what-the-service-holds-back"></a>[Hizmetin beklemeye aldığı görevler](docs/client-reference.md#what-the-service-holds-back) · <a name="what-the-local-agent-does"></a>[Yerel ajanın yaptığı işlemler](docs/client-reference.md#what-the-local-agent-does).
 - <a name="what-the-agent-sends-and-reads"></a>[Ajanın gönderdiği ve okuduğu veriler](docs/client-reference.md#what-the-agent-sends-and-reads) · <a name="what-the-agent-sends-to-the-service"></a>[Hizmete gönderilen veriler](docs/client-reference.md#what-the-agent-sends-to-the-service).
 - <a name="permissions-and-sandboxing"></a>[İzinler ve sandbox kullanımı](docs/client-reference.md#permissions-and-sandboxing) · <a name="other-ai-tools-credentials"></a>[Kimlik bilgilerinin kullanımı](docs/client-reference.md#other-ai-tools-credentials) · [SECURITY.md](SECURITY.md).
 

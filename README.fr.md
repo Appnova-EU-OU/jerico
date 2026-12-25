@@ -328,7 +328,7 @@ L’agent local s’exécute sous votre compte utilisateur, sans sandbox. Les va
 
 Consultez ces informations avant de connecter des espaces de travail sensibles :
 
-- <a name="what-the-service-holds-back"></a>[Ce que le service retient](docs/client-reference.md#what-the-service-holds-back) · <a name="what-the-local-agent-does"></a>[Ce que fait l’agent local](docs/client-reference.md#what-the-local-agent-does).
+- <a name="what-the-service-holds-back"></a>[Ce que le service met en attente](docs/client-reference.md#what-the-service-holds-back) · <a name="what-the-local-agent-does"></a>[Ce que fait l’agent local](docs/client-reference.md#what-the-local-agent-does).
 - <a name="what-the-agent-sends-and-reads"></a>[Ce que l’agent envoie et lit](docs/client-reference.md#what-the-agent-sends-and-reads) · <a name="what-the-agent-sends-to-the-service"></a>[Données envoyées au service](docs/client-reference.md#what-the-agent-sends-to-the-service).
 - <a name="permissions-and-sandboxing"></a>[Permissions et isolation en sandbox](docs/client-reference.md#permissions-and-sandboxing) · <a name="other-ai-tools-credentials"></a>[Utilisation des identifiants d’authentification](docs/client-reference.md#other-ai-tools-credentials) · [SECURITY.md](SECURITY.md).
 
