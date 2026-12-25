@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.300
+Where does the Activity listener start and stop?
+
+00:00:02.300 --> 00:00:04.500
+The demo starts with ≈600 tokens saved across projects.
+
+00:00:04.500 --> 00:00:07.000
+Codegraph locates ActivityPanel in the index.
+
+00:00:07.000 --> 00:00:10.120
+The agent reads the listener and its cleanup together.
+
+00:00:10.120 --> 00:00:11.960
+One lookup saves ≈288 tokens here.
+
+00:00:11.960 --> 00:00:14.000
+Total savings rise from 600 to ≈888 tokens.

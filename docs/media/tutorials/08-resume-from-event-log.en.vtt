@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.450
+A fresh session reads the Blueprint and project history.
+
+00:00:03.450 --> 00:00:05.440
+PR #42 fixed the duplicate rows.
+
+00:00:05.440 --> 00:00:07.210
+Next up, test repeated reconnects.
+
+00:00:07.210 --> 00:00:10.250
+The Event Log shows who checked the fix and what came next.
+
+00:00:10.250 --> 00:00:12.000
+Jerico asks to resume with that test.

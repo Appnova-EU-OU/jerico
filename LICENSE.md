@@ -26,6 +26,11 @@ attribution notices are in [NOTICE](NOTICE).
 
 npm dependencies are not vendored; each keeps its own licence.
 
+The separately sourced portrait incorporated into the brand film is licensed
+under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); see
+[media credits](docs/media/CREDITS.md) for attribution, modifications and
+trademarks. This exception does not modify package code licences.
+
 ## Contributions
 
 Contributions are accepted under the licence of the package they change, with a

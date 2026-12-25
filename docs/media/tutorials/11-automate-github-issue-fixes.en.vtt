@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.100
+Follow issue #43 from the inbox to a pull request.
+
+00:00:02.100 --> 00:00:04.000
+The flow needs your approval to edit code.
+
+00:00:04.000 --> 00:00:06.600
+Schedule a daily check for open GitHub issues.
+
+00:00:06.600 --> 00:00:08.400
+Issue #43 shows the previous project’s data.
+
+00:00:08.400 --> 00:00:10.800
+Start with “Fix, then ask me” and select the finding.
+
+00:00:10.800 --> 00:00:13.200
+Choose a review team, a developer and a repository.
+
+00:00:13.200 --> 00:00:15.470
+Simulate the approval step before publishing.
+
+00:00:15.470 --> 00:00:17.650
+Publish v1, preview it and run it once.
+
+00:00:17.650 --> 00:00:20.850
+Three reviewers trace the bug to a shared cache key.
+
+00:00:20.850 --> 00:00:23.100
+The flow waits for approval before any edits.
+
+00:00:23.100 --> 00:00:25.350
+Each project gets its own cache key.
+
+00:00:25.350 --> 00:00:27.900
+Switching projects now shows 1 → 0 → 1 rows.
+
+00:00:27.900 --> 00:00:30.000
+PR #44 is open. You decide when to merge.
