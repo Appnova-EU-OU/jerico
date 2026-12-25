@@ -1,0 +1,25 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.330
+Three agents investigate the same invoice bug.
+
+00:00:02.330 --> 00:00:04.800
+Claude finds duplicates. Codex finds missing invoices.
+
+00:00:04.800 --> 00:00:06.900
+Jerico reproduces both failures on the same version.
+
+00:00:06.900 --> 00:00:09.000
+The agents rerun the cases they missed.
+
+00:00:09.000 --> 00:00:11.600
+OpenCode gets two failing tests and a clear target.
+
+00:00:11.600 --> 00:00:13.500
+The fix saves the receipt and invoice together.
+
+00:00:13.500 --> 00:00:15.130
+Jerico retests both cases.
+
+00:00:15.130 --> 00:00:18.000
+Both pass. One row per invoice, every time.

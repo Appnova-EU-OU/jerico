@@ -1,0 +1,19 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.300
+Activity dinleyicisi nerede eklenip kaldırılıyor?
+
+00:00:02.300 --> 00:00:04.500
+Örnek projelerde başlangıçtaki toplam tasarruf ≈600 token.
+
+00:00:04.500 --> 00:00:07.000
+Codegraph, dizinde ActivityPanel bileşenini buluyor.
+
+00:00:07.000 --> 00:00:10.120
+Ajan, dinleyiciyi ekleyen ve kaldıran kodu birlikte okuyor.
+
+00:00:10.120 --> 00:00:11.960
+Bu sorguda kazanç ≈288 token.
+
+00:00:11.960 --> 00:00:14.000
+Toplam tasarruf 600’den ≈888’e çıktı.

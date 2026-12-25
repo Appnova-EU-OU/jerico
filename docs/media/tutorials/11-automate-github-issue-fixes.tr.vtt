@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.100
+43 numaralı sorunu gelen kutusundan PR’a kadar izle.
+
+00:00:02.100 --> 00:00:04.000
+Kod değişikliği için akış senin onayını bekler.
+
+00:00:04.000 --> 00:00:06.600
+Açık GitHub sorunları için günlük kontrol planlanıyor.
+
+00:00:06.600 --> 00:00:08.400
+Proje değişince eski veriler ekranda kalıyor.
+
+00:00:08.400 --> 00:00:10.800
+“Fix, then ask me” şablonu ve ilgili bulgu seçiliyor.
+
+00:00:10.800 --> 00:00:13.200
+İnceleme ekibi, geliştirici ve kod deposu belirleniyor.
+
+00:00:13.200 --> 00:00:15.470
+Yayınlamadan önce onay adımı simüle ediliyor.
+
+00:00:15.470 --> 00:00:17.650
+İlk sürüm yayımlanıp çalıştırılıyor.
+
+00:00:17.650 --> 00:00:20.850
+Üç incelemeci hatayı ortak bir önbellek anahtarına kadar izliyor.
+
+00:00:20.850 --> 00:00:23.100
+Akış, kod değişmeden önce insan onayını bekliyor.
+
+00:00:23.100 --> 00:00:25.350
+Her projeye ayrı önbellek anahtarı veriliyor.
+
+00:00:25.350 --> 00:00:27.900
+Projeler arasında geçişte satır sayısı artık 1 → 0 → 1.
+
+00:00:27.900 --> 00:00:30.000
+PR #44 açıldı. Birleştirme kararı sende.
