@@ -2,6 +2,9 @@
   <img src="docs/media/jerico-logo.png" alt="Jerico metallic 3D branching mark" width="120">
 </p>
 <h1 align="center">Jerico</h1>
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.ko.md">한국어</a> · <a href="README.tr.md">Türkçe</a>
+</p>
 <h3 align="center">Think like a CTO. Ship like a team.</h3>
 <p align="center">Coordinate the AI agents you already use across your own machines.<br>
 Plan work, compare independent findings, approve decisions and ship verified changes from one workspace.</p>
