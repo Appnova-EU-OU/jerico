@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Jerico</h1>
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <strong>한국어</strong> · <a href="README.tr.md">Türkçe</a>
+  <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <strong>한국어</strong> · <a href="README.tr.md">Türkçe</a> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ar.md">العربية</a>
 </p>
 <h3 align="center">CTO처럼 생각하고, 팀처럼 결과물을 내세요.</h3>
 <p align="center">이미 사용 중인 AI 에이전트를 여러 대의 자신의 머신에서 통합 관리하세요.<br>
