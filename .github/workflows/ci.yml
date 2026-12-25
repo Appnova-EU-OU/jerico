@@ -34,6 +34,9 @@ jobs:
         run: scripts/secret-scan.sh
 
   build-test:
+    # PRs and explicit manual runs validate builds. Main exports retain the secret scan
+    # but do not rerun the expensive build/test matrix after publication.
+    if: github.event_name != 'push'
     name: Build and test (${{ matrix.os }})
     strategy:
       fail-fast: false
