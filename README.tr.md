@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Jerico</h1>
 <p align="center">
-  <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.ko.md">한국어</a> · <strong>Türkçe</strong>
+  <a href="README.md">English</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.ko.md">한국어</a> · <strong>Türkçe</strong> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ar.md">العربية</a>
 </p>
 <h3 align="center">CTO gibi düşün. Bir ekip gibi ürün çıkar.</h3>
 <p align="center">Halihazırda kullandığın yapay zekâ ajanlarını kendi makinelerin arasında koordine et.<br>

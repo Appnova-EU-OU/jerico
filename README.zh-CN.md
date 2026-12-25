@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Jerico</h1>
 <p align="center">
-  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.ko.md">한국어</a> · <a href="README.tr.md">Türkçe</a>
+  <a href="README.md">English</a> · <strong>简体中文</strong> · <a href="README.es.md">Español</a> · <a href="README.fr.md">Français</a> · <a href="README.ko.md">한국어</a> · <a href="README.tr.md">Türkçe</a> · <a href="README.ja.md">日本語</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ar.md">العربية</a>
 </p>
 <h3 align="center">像 CTO 一样思考，像团队一样交付。</h3>
 <p align="center">在自己的多台设备上协调你已经在使用的 AI 智能体。<br>
