@@ -1,0 +1,3 @@
+        <desktop:Extension Category="windows.startupTask" Executable="app\jerico.exe" EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask TaskId="JericoStartup" Enabled="false" DisplayName="Jerico" />
+        </desktop:Extension>

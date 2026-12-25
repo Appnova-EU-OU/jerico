@@ -1,0 +1,8 @@
+#!/bin/sh
+# Harness-only idb stand-in: reports an iPhone-sized logical viewport.
+[ "$JERICO_ISOLATED_HARNESS" = 1 ] || { echo "wslh idb shim: refusing outside JERICO_ISOLATED_HARNESS=1" >&2; exit 64; }
+case "$1" in
+  describe) echo '{"screen_dimensions":{"width_points":390,"height_points":844}}'; exit 0 ;;
+  ui) echo '[]'; exit 0 ;;
+  *) echo "wslh idb shim: unsupported $*" >&2; exit 1 ;;
+esac

@@ -1,0 +1,74 @@
+{
+  "name": "@jerico/shared",
+  "version": "1.7.1",
+  "license": "Apache-2.0",
+  "description": "Shared types and constants for Jerico packages",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    },
+    "./host-paths": {
+      "types": "./dist/host-paths.d.ts",
+      "import": "./dist/host-paths.js",
+      "require": "./dist/host-paths.js"
+    },
+    "./duty-smoke-protocol": {
+      "types": "./dist/duty-smoke-protocol.d.ts",
+      "import": "./dist/duty-smoke-protocol.js",
+      "require": "./dist/duty-smoke-protocol.js"
+    },
+    "./windows-token": {
+      "types": "./dist/windows-token.d.ts",
+      "import": "./dist/windows-token.js",
+      "require": "./dist/windows-token.js"
+    },
+    "./settings-file": {
+      "types": "./dist/settings-file.d.ts",
+      "import": "./dist/settings-file.js",
+      "require": "./dist/settings-file.js"
+    },
+    "./rules": {
+      "types": "./dist/rules/index.d.ts",
+      "import": "./dist/rules/index.js",
+      "require": "./dist/rules/index.js"
+    },
+    "./test-utils": {
+      "types": "./dist/test-utils/index.d.ts",
+      "import": "./dist/test-utils/index.js",
+      "require": "./dist/test-utils/index.js"
+    },
+    "./live-recipe": {
+      "types": "./dist/live-recipe.d.ts",
+      "import": "./dist/live-recipe.js",
+      "require": "./dist/live-recipe.js"
+    },
+    "./live-host-backend": {
+      "types": "./dist/live-host-backend.d.ts",
+      "import": "./dist/live-host-backend.js",
+      "require": "./dist/live-host-backend.js"
+    }
+  },
+  "scripts": {
+    "prepare": "tsc",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.37",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Appnova-EU-OU/jerico.git",
+    "directory": "packages/shared"
+  },
+  "homepage": "https://github.com/Appnova-EU-OU/jerico#readme",
+  "bugs": {
+    "url": "https://github.com/Appnova-EU-OU/jerico/issues"
+  }
+}

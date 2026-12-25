@@ -1,0 +1,95 @@
+=== ARRAY ===
+import { afterAll, expect, mock, test } from 'bun:test'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+
+const forbiddenCalls: unknown[][] = []
+let forbiddenNetworkCalls = 0
+const originalFetch = globalThis.fetch
+const originalHome = process.env['HOME']
+const originalProfile = process.env['BRIDGE_PROFILE']
+const originalIsolatedHarness = process.env['JERICO_ISOLATED_HARNESS']
+const originalFileTokenStore = process.env['JERICO_HARNESS_FILE_TOKEN_STORE']
+globalThis.fetch = (() => { forbiddenNetworkCalls++; throw new Error('DENIED network') }) as typeof fetch
+mock.module('node:child_process', () => ({
+  execFileSync: (...args: unknown[]) => { forbiddenCalls.push(args); throw new Error('DENIED subprocess') },
+  execSync: (...args: unknown[]) => { forbiddenCalls.push(args); throw new Error('DENIED subprocess') },
+  spawn: (...args: unknown[]) => { forbiddenCalls.push(args); throw new Error('DENIED subprocess') },
+  spawnSync: (...args: unknown[]) => { forbiddenCalls.push(args); throw new Error('DENIED subprocess') },
+}))
+=== TOKEN ===
+import { afterAll, beforeEach, expect, mock, test } from 'bun:test'
+import fs from 'node:fs'
+import os from 'node:os'
+import * as nodeFs from 'node:fs'
+import * as nodeOs from 'node:os'
+import path from 'node:path'
+
+const realRenameSync = nodeFs.renameSync
+const realFetch = globalThis.fetch
+const originalEnv = {
+  HOME: process.env['HOME'],
+  BRIDGE_PROFILE: process.env['BRIDGE_PROFILE'],
+  JERICO_ISOLATED_HARNESS: process.env['JERICO_ISOLATED_HARNESS'],
+  JERICO_HARNESS_FILE_TOKEN_STORE: process.env['JERICO_HARNESS_FILE_TOKEN_STORE'],
+}
+const fixtureHome = '__FIXTURE_HOME__'
+const calls: { bin: string; args: string[] }[] = []
+const keychain = new Map<string, string>()
+const networkCalls: unknown[][] = []
+let adversarialOutput = false
+let failRenamePath = ''
+let consoleEvents: Record<string, unknown>[] = []
+let originalConsoleLog = console.log
+
+process.env['HOME'] = fixtureHome
+process.env['BRIDGE_PROFILE'] = 'token-diagnostics-fixture'
+delete process.env['JERICO_ISOLATED_HARNESS']
+delete process.env['JERICO_HARNESS_FILE_TOKEN_STORE']
+globalThis.fetch = ((...args: unknown[]) => { networkCalls.push(args); throw new Error('DENIED network') }) as typeof fetch
+
+mock.module('node:os', () => ({ ...nodeOs, homedir: () => fixtureHome }))
+mock.module('node:fs', () => {
+  const renameSync = (from: fs.PathLike, to: fs.PathLike) => {
+    if (String(to) === failRenamePath) throw Object.assign(new Error('injected rename failure'), { code: 'EIO' })
+    return realRenameSync(from, to)
+  }
+  return {
+    ...nodeFs,
+    renameSync,
+    default: { ...nodeFs.default, renameSync },
+  }
+})
+mock.module('node:child_process', () => ({
+  execFileSync: (bin: string, args: string[]) => {
+    calls.push({ bin, args: [...args] })
+    if (bin !== '/usr/bin/security') throw new Error('DENIED subprocess')
+    if (adversarialOutput) throw Object.assign(new Error('security failure'), { status: 1, stderr: 'secret-stderr-marker', stdout: 'secret-stdout-marker' })
+    const command = args[0]
+    const account = args[args.indexOf('-a') + 1]
+    if (command === 'find-generic-password') {
+      const token = keychain.get(account)
+      if (token !== undefined) return token
+      throw Object.assign(new Error('missing'), { status: 44 })
+    }
+    if (command === 'add-generic-password') {
+      keychain.set(account, args[args.indexOf('-w') + 1] ?? '')
+      return ''
+    }
+    if (command === 'delete-generic-password') {
+      if (!keychain.delete(account)) throw Object.assign(new Error('missing'), { status: 44 })
+      return ''
+    }
+    throw new Error('DENIED security operation')
+  },
+  execFile: () => { throw new Error('DENIED subprocess') },
+  execSync: () => { throw new Error('DENIED subprocess') },
+  spawn: () => { throw new Error('DENIED subprocess') },
+  spawnSync: () => { throw new Error('DENIED subprocess') },
+}))
+for (const moduleName of ['node:http', 'node:https', 'node:net', 'node:dgram']) {
+  mock.module(moduleName, () => new Proxy({}, {
+    get: (_target, property) => (...args: unknown[]) => { networkCalls.push([moduleName, property, ...args]); throw new Error(`DENIED network: ${moduleName}.${String(property)}`) },
+  }))
+}

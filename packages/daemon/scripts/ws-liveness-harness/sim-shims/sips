@@ -1,0 +1,12 @@
+#!/bin/sh
+# Harness-only timing wrapper for the daemon's sips JPEG ladder in SIM rows: runs
+# the real /usr/bin/sips and appends start/end milliseconds next to itself, so the
+# judge can report the capture + ladder cost per frame (ruling R7 R-D). Refuses
+# outside the isolated harness.
+[ "$JERICO_ISOLATED_HARNESS" = 1 ] || { echo "wslh sips shim: refusing outside JERICO_ISOLATED_HARNESS=1" >&2; exit 64; }
+LOG="$(dirname "$0")/capture-timing.log"
+now() { /usr/bin/perl -MTime::HiRes=time -e 'printf "%d\n", time * 1000'; }
+echo "$(now) sips_start" >> "$LOG"
+/usr/bin/sips "$@"; rc=$?
+echo "$(now) sips_end $rc" >> "$LOG"
+exit $rc

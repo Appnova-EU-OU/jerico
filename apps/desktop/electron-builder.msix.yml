@@ -1,0 +1,51 @@
+# Microsoft Store (MSIX) package. Standalone on purpose: `--config` replaces electron-builder.yml,
+# so the NSIS and macOS builds are not affected. Run through `pnpm package:msix`
+# (scripts/package-msix.mjs): electron-builder alone produces an INTERMEDIATE package that the
+# Store would reject; the script rewrites its manifest and packs the uploadable one.
+appId: io.appnova.jerico
+productName: jerico
+
+directories:
+  output: dist-store
+  # appx/ under here holds the tile and Store images (scripts/render-msix-assets.py).
+  buildResources: msix
+
+files:
+  - out/**/*
+  - package.json
+
+extraResources:
+  - from: fonts-licenses
+    to: fonts-licenses
+
+asar: true
+# The only runtime dependency is pure JS; never rebuild or install anything.
+npmRebuild: false
+# No app-update.yml in the package: the Store updates it.
+publish: null
+
+win:
+  target:
+    - target: appx
+      arch: [x64]
+  icon: build/icon.png
+  extraResources:
+    - from: resources/bridge-agent.exe
+      to: bridge-agent.exe
+  # Becomes <uap:Extension Category="windows.protocol"> in AppxManifest.xml.
+  protocols:
+    - name: Jerico
+      schemes:
+        - jerico
+
+appx:
+  # Store identity from Partner Center, verbatim.
+  identityName: JericoAppnova.Jerico
+  publisher: CN=F5135595-15A9-4F4C-B0CF-50E5A0140375
+  publisherDisplayName: Jerico Appnova
+  displayName: Jerico
+  applicationId: Jerico
+  backgroundColor: "#1b1b1b"
+  # The startup task, declared disabled: the user turns it on in Windows Settings.
+  customExtensionsPath: msix/extensions.xml
+  artifactName: intermediate-do-not-upload.${ext}

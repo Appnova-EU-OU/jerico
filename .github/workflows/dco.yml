@@ -1,0 +1,36 @@
+name: DCO
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  dco:
+    name: DCO
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/github-script@60a0d83039c74a4aee543508d2ffcb1c3799cdea # v7.0.1
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          PR_COMMITS: ${{ github.event.pull_request.commits }}
+        with:
+          script: |
+            const number = Number(process.env.PR_NUMBER)
+            const count = Number(process.env.PR_COMMITS)
+            if (!Number.isInteger(count) || count < 1 || count > 250) return core.setFailed('PR commit count exceeds 250 or is invalid')
+            const commits = await github.paginate(github.rest.pulls.listCommits, {
+              owner: context.repo.owner, repo: context.repo.repo, pull_number: number, per_page: 100
+            })
+            if (commits.length !== count) return core.setFailed(`listed ${commits.length} of ${count} commits`)
+            const file = await github.rest.repos.getContent({
+              owner: context.repo.owner, repo: context.repo.repo,
+              path: 'scripts/dco-check.mjs', ref: context.payload.repository.default_branch
+            })
+            if (file.data.type !== 'file' || file.data.encoding !== 'base64') return core.setFailed('DCO checker unavailable')
+            const source = Buffer.from(file.data.content, 'base64').toString('utf8')
+            const { checkDco } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`)
+            const failures = checkDco(commits, count)
+            if (failures.length) core.setFailed(failures.join('\n'))
+            else core.info(`DCO ok: ${count} commit(s)`)

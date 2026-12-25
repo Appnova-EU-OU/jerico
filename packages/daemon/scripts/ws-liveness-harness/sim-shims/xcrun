@@ -1,0 +1,23 @@
+#!/bin/sh
+# Harness-only xcrun stand-in for the SIM rows: one fake booted device whose
+# screenshot is the synthetic ~2.5 MB PNG next to this script. Refuses to run
+# outside the isolated harness so it can never answer for a real simulator.
+[ "$JERICO_ISOLATED_HARNESS" = 1 ] || { echo "wslh xcrun shim: refusing outside JERICO_ISOLATED_HARNESS=1" >&2; exit 64; }
+UDID=00000000-0000-4000-8000-000000000720
+DEVICES="{\"devices\":{\"com.apple.CoreSimulator.SimRuntime.iOS-18-0\":[{\"udid\":\"$UDID\",\"name\":\"wslh iPhone\",\"state\":\"Booted\",\"isAvailable\":true}]}}"
+[ "$1" = simctl ] || { echo "wslh xcrun shim: unsupported: $*" >&2; exit 1; }
+shift
+case "$1" in
+  help) echo "usage: simctl (wslh shim)"; exit 0 ;;
+  list) echo "$DEVICES"; exit 0 ;;
+  shutdown) exit 0 ;;
+  io)
+    [ "$2" = "$UDID" ] && [ "$3" = screenshot ] && [ -n "$4" ] || { echo "wslh xcrun shim: unsupported io: $*" >&2; exit 1; }
+    # Screenshot start/end go to the same timing log as the sips shim (R7 R-D).
+    LOG="$(dirname "$0")/capture-timing.log"
+    echo "$(/usr/bin/perl -MTime::HiRes=time -e 'printf "%d\n", time * 1000') shot_start" >> "$LOG"
+    /bin/cp "$(dirname "$0")/sim-source.png" "$4"; rc=$?
+    echo "$(/usr/bin/perl -MTime::HiRes=time -e 'printf "%d\n", time * 1000') shot_end $rc" >> "$LOG"
+    exit $rc ;;
+  *) echo "wslh xcrun shim: unsupported simctl $*" >&2; exit 1 ;;
+esac

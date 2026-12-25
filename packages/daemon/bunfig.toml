@@ -1,0 +1,3 @@
+[test]
+pathIgnorePatterns = ["**/*.win32.test.ts"]
+preload = ["./src/__tests__/preload-forbid-real-keychain.ts"]

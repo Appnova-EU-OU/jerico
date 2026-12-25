@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jerico.appnova.io/schemas/jerico.rulepack-1.json",
+  "title": "Jerico rule pack (jerico.rulepack/1)",
+  "description": "Data consumed by the Jerico rules engine. Phase 1 executes only the vendor (builtin) pack; scope, author, permissions, conflicts and provenance are already part of every rule so user-authored rules (Phase 2) need no schema change. Numbers are integers only and object keys are ASCII, so every implementation canonicalizes and digests a pack identically.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "id", "version", "preamble", "budgets", "rules"],
+  "properties": {
+    "schema": { "const": "jerico.rulepack/1" },
+    "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+    "version": { "type": "integer", "minimum": 1 },
+    "preamble": { "type": "string", "minLength": 1, "description": "Opening paragraph of every rendered constitution." },
+    "footer": { "type": ["string", "null"], "description": "Closing line of every rendered constitution." },
+    "budgets": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["constitution"],
+      "properties": {
+        "constitution": {
+          "type": "object",
+          "description": "Maximum rendered length (UTF-16 code units, i.e. JavaScript string length) per role. A pack whose render exceeds a budget does not compile; the engine never truncates.",
+          "required": ["default"],
+          "propertyNames": { "enum": ["default", "orchestrator", "developer", "reviewer", "planner", "executor", "shell", "runner"] },
+          "additionalProperties": { "type": "integer", "minimum": 1 }
+        }
+      }
+    },
+    "rules": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/rule" } }
+  },
+  "$defs": {
+    "role": { "enum": ["*", "orchestrator", "developer", "reviewer", "planner", "executor", "shell", "runner"] },
+    "mode": { "enum": ["off", "shadow", "enforce"] },
+    "decision": { "enum": ["allow", "record", "warn", "ask", "refuse"] },
+    "point": {
+      "enum": [
+        "panel.spawn", "panel.spawn.reserve", "panel.kill", "panel.input", "panel.message", "panel.configure",
+        "task.dispatch", "task.seat", "task.track", "todo.write", "run.control", "schedule.write", "completion.submit",
+        "panel.liveness", "shell.write"
+      ]
+    },
+    "fact": {
+      "enum": [
+        "caller.channel", "caller.panelId", "caller.role", "target.panelId", "target.agentKey", "target.isShell",
+        "text.destructive", "text.reason", "request.confirm", "spawn.role", "spawn.agentKey", "machine.agentWorkers",
+        "machine.activePanelCap", "project.agentWorkerLimit", "delivery.stale", "delivery.reason",
+        "task.workIdPresent", "task.crossWorkJudgeAuthor", "task.targetAlreadyHoldsSeat", "task.soleSeatOccupied",
+        "task.quorumConfigured", "task.quorumShort", "task.diversityLimited"
+      ]
+    },
+    "permissionToken": {
+      "enum": ["vendor", "none", "self", "workspace.owner", "workspace.settings.write", "workspace.members.manage", "project.write", "prompts.write"]
+    },
+    "literal": { "type": ["string", "integer", "boolean", "null"] },
+    "bound": {
+      "description": "Right-hand side of an integer comparison: a literal, or max(atLeast, fact - minus) over an integer fact the point supplies. A null fact never satisfies the comparison.",
+      "oneOf": [
+        { "type": "integer" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["fact"],
+          "properties": {
+            "fact": { "$ref": "#/$defs/fact" },
+            "minus": { "type": "integer", "minimum": 0 },
+            "atLeast": { "type": "integer" }
+          }
+        }
+      ]
+    },
+    "expr": {
+      "description": "Predicate over registered facts. Which facts a point supplies, and their types and trust classes, are owned by the engine registry (op `registry`).",
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 1,
+      "properties": {
+        "all": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/expr" } },
+        "any": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/expr" } },
+        "not": { "$ref": "#/$defs/expr" },
+        "eq": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/fact" }, { "$ref": "#/$defs/literal" }], "minItems": 2, "maxItems": 2 },
+        "ne": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/fact" }, { "$ref": "#/$defs/literal" }], "minItems": 2, "maxItems": 2 },
+        "in": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/fact" }, { "type": "array", "items": { "type": "string" } }], "minItems": 2, "maxItems": 2 },
+        "gt": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/fact" }, { "$ref": "#/$defs/bound" }], "minItems": 2, "maxItems": 2 },
+        "gte": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/fact" }, { "$ref": "#/$defs/bound" }], "minItems": 2, "maxItems": 2 },
+        "lt": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/fact" }, { "$ref": "#/$defs/bound" }], "minItems": 2, "maxItems": 2 },
+        "lte": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/fact" }, { "$ref": "#/$defs/bound" }], "minItems": 2, "maxItems": 2 },
+        "eqFacts": { "type": "array", "prefixItems": [{ "$ref": "#/$defs/fact" }, { "$ref": "#/$defs/fact" }], "minItems": 2, "maxItems": 2 }
+      },
+      "additionalProperties": false
+    },
+    "remedy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "status", "message"],
+      "properties": {
+        "code": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+        "status": { "type": "integer", "minimum": 400, "maximum": 599 },
+        "message": { "type": "string", "minLength": 1, "description": "May reference string facts of the point as {fact.name}." }
+      }
+    },
+    "case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["when", "decision"],
+      "properties": {
+        "points": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/point" } },
+        "when": { "$ref": "#/$defs/expr" },
+        "decision": { "$ref": "#/$defs/decision" },
+        "remedy": { "$ref": "#/$defs/remedy" }
+      }
+    },
+    "evaluator": {
+      "oneOf": [
+        { "type": "object", "additionalProperties": false, "required": ["type"], "properties": { "type": { "const": "prose" } } },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "points", "cases"],
+          "properties": {
+            "type": { "const": "predicate" },
+            "points": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/point" } },
+            "cases": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/case" } }
+          }
+        }
+      ]
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema", "id", "rev", "kind", "title", "intent", "appliesTo", "rank", "text", "evaluator", "mode",
+        "scope", "author", "permissions", "provenance"
+      ],
+      "properties": {
+        "schema": { "const": "jerico.rule/1" },
+        "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)+$" },
+        "rev": { "type": "integer", "minimum": 1 },
+        "kind": { "enum": ["authority", "safety", "approval", "capacity", "protocol", "routing", "evidence", "quality", "tracking", "convention"] },
+        "title": { "type": "string", "minLength": 1 },
+        "intent": { "type": "string", "minLength": 1, "description": "Why the rule exists; not rendered." },
+        "appliesTo": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["roles"],
+          "properties": { "roles": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/role" } } }
+        },
+        "rank": { "type": "integer", "minimum": 0, "description": "Order within its kind; lower renders and evaluates first." },
+        "text": { "type": "string", "minLength": 1, "maxLength": 600, "description": "The single constitution line this rule contributes." },
+        "evaluator": { "$ref": "#/$defs/evaluator" },
+        "mode": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["default", "floor"],
+          "properties": {
+            "default": { "$ref": "#/$defs/mode" },
+            "floor": { "$ref": "#/$defs/mode", "description": "The loosest mode any override may set." }
+          }
+        },
+        "selfProtection": {
+          "type": "boolean",
+          "description": "The rule may let a caller-asserted fact decide an enforced block because it only protects callers from their own mistakes; it is never an authorization."
+        },
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["level", "workspaceId", "projectId", "userId"],
+          "description": "builtin: no bindings. workspace: workspaceId. project: workspaceId+projectId. project_member: workspaceId+projectId+userId. personal: userId. Only builtin executes in Phase 1.",
+          "properties": {
+            "level": { "enum": ["builtin", "workspace", "project", "project_member", "personal"] },
+            "workspaceId": { "type": ["string", "null"] },
+            "projectId": { "type": ["string", "null"] },
+            "userId": { "type": ["string", "null"] }
+          }
+        },
+        "author": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["type", "id", "createdVia"],
+          "properties": {
+            "type": { "enum": ["vendor", "user", "agent"] },
+            "id": { "type": "string", "minLength": 1 },
+            "createdVia": { "enum": ["release", "ui", "cli", "agent_draft", "import"] }
+          }
+        },
+        "permissions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["write", "activate", "loosen", "requireChannel"],
+          "properties": {
+            "write": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/permissionToken" } },
+            "activate": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/permissionToken" } },
+            "loosen": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/permissionToken" }, "description": "Who may lower the rule's mode. A rule whose floor is enforce must say [\"none\"]." },
+            "requireChannel": { "enum": ["ui", "any"], "description": "ui: changes are accepted only from a human browser session, never from an agent token." }
+          }
+        },
+        "conflictsWith": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["ref", "resolution"],
+            "properties": {
+              "ruleId": { "type": "string" },
+              "ref": { "type": "string", "minLength": 1 },
+              "resolution": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sources"],
+          "properties": {
+            "sources": { "type": "array", "minItems": 1, "items": { "type": "string", "not": { "pattern": "^docs/(reports|briefs)/" } } },
+            "inventory": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    }
+  }
+}
