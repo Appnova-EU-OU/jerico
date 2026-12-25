@@ -1,6 +1,6 @@
 # Tutorial video sources
 
-Each MP4 is a first-party public guide clip or a recording of its public interactive demo. All content depicts an illustrative project, not private work or live agent results. [Tutorial index](../../tutorials/README.md).
+Each MP4 is a first-party public guide clip or a recording of its public interactive demo. All content depicts an illustrative project, not private work or live agent results. Lesson 01 masks incidental account/project and local-user paths visible in the published terminal artwork; the lesson actions are unchanged. [Tutorial index](../../tutorials/README.md).
 
 | Lesson | Recording | Source | Duration | SHA-256 |
 |---|---|---|---|---|

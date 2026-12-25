@@ -2,9 +2,9 @@
 
 [Back to the main README](../README.md) · [Tutorials](tutorials/README.md)
 
-Plan, dispatch and watch the AI coding agents already installed on your machines from one browser tab. Jerico drives Claude Code, Codex, Qwen, OpenCode, Kimi, Antigravity, Aider, Ollama, Forge, GitHub Copilot CLI and a plain shell with your own logins, and Pi as an opt-in (see [Agents](#agents)).
+Plan, dispatch and watch the AI coding agents already installed on your machines from one browser tab. Jerico drives Claude Code, Codex, Qwen, OpenCode, Kimi, Antigravity, Aider, Ollama, Forge, GitHub Copilot CLI and a plain shell with your own logins, and Pi as an opt-in with a separate workspace login (see [Agents](#agents)).
 
-[Download for macOS or Windows](https://github.com/Appnova-EU-OU/jerico/releases/latest) · `npm install -g bridge-agent` · [Open Jerico](https://jerico.appnova.io) · [Privacy](https://jerico.appnova.io/privacy)
+[Download for macOS or Windows](https://github.com/Appnova-EU-OU/jerico/releases/latest) · `npm install -g bridge-agent` (Node.js 20+) · [Open Jerico](https://jerico.appnova.io) · [Privacy](https://jerico.appnova.io/privacy)
 
 > **This repository contains the parts that run on your machine:** the local agent, desktop app and MCP servers. Planning, dispatching and the web interface run on the closed-source Jerico service, whose code is not in this repository. The hosted service is the default and is currently invitation-only. Self-hosting is not available today.
 
@@ -45,7 +45,7 @@ flowchart LR
 
 ## Get started
 
-1. Download the signed and notarized [macOS app](https://github.com/Appnova-EU-OU/jerico/releases/latest) (Apple silicon or Intel) or the unsigned [Windows installer](https://github.com/Appnova-EU-OU/jerico/releases/latest) (x64), or install the agent with `npm install -g bridge-agent`.
+1. Download the signed and notarized [macOS app](https://github.com/Appnova-EU-OU/jerico/releases/latest) (Apple silicon or Intel) or the unsigned [Windows installer](https://github.com/Appnova-EU-OU/jerico/releases/latest) (x64), or install the agent with `npm install -g bridge-agent` (Node.js 20 or later).
 2. Request access to the invitation-only hosted service at [hello@appnova.io](mailto:hello@appnova.io), then sign in. Open Settings → Daemon Tokens → New to create a token.
 3. Paste the token into the app or run `bridge-agent auth`, then connect your machine.
 
@@ -125,7 +125,7 @@ Usage endpoints are vendor-owned and some are undocumented, so readings can stop
 | Agent drives orchestration through MCP | Hosted | Connected orchestrator can call service tools | You copy prompts |
 | Indexed symbols, callers and diff impact | Local | Code-graph MCP tools | Manual code search |
 | Vendor usage readings | Local | Claude Code, Codex, Copilot, Kimi and Antigravity where available | Check each vendor |
-| Existing agent subscriptions | Local | Uses your CLI logins | Uses your CLI logins |
+| Existing agent subscriptions | Local | Uses your CLI logins (except opt-in Pi, which uses a separate workspace login) | Uses your CLI logins |
 | AI CLIs and logins | Local | Stay on your machine | Stay on your machine |
 | Terminal output and browser-opened files | Hosted | Pass through the service | Stay in your own workflow |
 

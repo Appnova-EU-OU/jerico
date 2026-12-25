@@ -9,6 +9,7 @@ Plan work, compare independent findings, approve decisions and ship verified cha
   <a href="https://github.com/Appnova-EU-OU/jerico/releases/latest"><strong>Download</strong></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="https://jerico.appnova.io">Open hosted app</a> ·
+  <a href="mailto:hello@appnova.io">Request hosted access</a> ·
   <a href="docs/tutorials/README.md">17 tutorials</a> ·
   <a href="docs/client-reference.md">Technical reference</a> ·
   <a href="CONTRIBUTING.md">Contribute</a>
@@ -23,7 +24,7 @@ Plan work, compare independent findings, approve decisions and ship verified cha
   <a href="docs/media/jerico-brand-film.mp4"><img src="docs/media/jerico-brand-film.jpg" alt="Watch the 32-second Jerico vision film" width="700"></a><br>
   <a href="docs/media/jerico-brand-film.mp4"><strong>Watch / download the 32-second vision film (MP4)</strong></a> · <a href="docs/media/CREDITS.md">Media credits</a>
 </p>
-<p align="center"><sub>Illustrative brand film, not live execution or an endorsement by any third party.</sub></p>
+<p align="center"><sub>Illustrative brand film, not live execution or an endorsement by any third party. If GitHub shows the file page, select <strong>Download raw file</strong> to play locally.</sub></p>
 
 ## Why Jerico?
 
@@ -38,19 +39,29 @@ The future of small software teams is not just more AI terminals. It's the abili
 | **Shared context** | Preserve plans with Blueprints, team rules, Event Log and project context; investigate callers and diff impact with Codegraph. |
 | **Review and delivery** | Inspect file changes and session outputs; use reviewers, smoke checks and pull requests with a human decision. |
 
-Jerico uses your installed CLIs and existing logins: Claude Code, Codex, Antigravity, OpenCode, Qwen, Kimi, Forge, GitHub Copilot CLI, Aider, Ollama, plain shell and opt-in Pi. [Full compatibility matrix](docs/client-reference.md#agents).
+<a name="agents"></a>
+
+Jerico coordinates your installed CLIs: Claude Code, Codex, Antigravity, OpenCode, Qwen, Kimi, Forge, GitHub Copilot CLI, Aider, Ollama, plain shell and opt-in Pi. It generally uses your existing CLI logins; Pi uses a separate workspace login. [Full compatibility matrix](docs/client-reference.md#agents).
 
 The workflows above involve the hosted service. They are not standalone features of the open client, nor a guarantee that agents will produce correct output.
+
+<a name="what-it-looks-like"></a>
 
 ## See it in action
 
 <p align="center"><img src="docs/media/orchestration-run.gif" alt="Orchestrator dispatches a brief to three connected worker sessions and monitors reports" width="860"></p>
 
-The recording shows direct brief dispatch, not approval of a dependency-ordered plan. Explore [more hosted workflow recordings](docs/client-reference.md#what-it-looks-like) and the [complete tutorial library](docs/tutorials/README.md).
+<a name="how-a-run-works-hosted"></a>
+
+The recording shows direct brief dispatch, not approval of a dependency-ordered plan. Read [how a hosted run works](docs/client-reference.md#how-a-run-works-hosted). Explore [more hosted workflow recordings](docs/client-reference.md#what-it-looks-like) and the [complete tutorial library](docs/tutorials/README.md).
+
+<a name="get-started"></a>
 
 ## Quick start
 
-1. Install a [release](https://github.com/Appnova-EU-OU/jerico/releases/latest) or run `npm install -g bridge-agent`.
+Before installing, read the [permissions and data-flow disclosure](#permissions-and-sandboxing): the local agent runs with your account's permissions, without its own sandbox.
+
+1. Install a [release](https://github.com/Appnova-EU-OU/jerico/releases/latest) or, with Node.js 20 or later, run `npm install -g bridge-agent`.
 2. Request hosted access at [hello@appnova.io](mailto:hello@appnova.io). Sign in, then open Settings → Daemon Tokens → New.
 3. Paste the token into the app or run `bridge-agent auth` and connect your machine.
 4. Add a project, start an installed agent and open its terminal. Review any first-run CLI trust or integration dialog before proceeding.
@@ -96,6 +107,8 @@ flowchart LR
   end
 ```
 
+<a name="whats-in-this-repository"></a>
+
 | Open client / package | Licence |
 |---|---|
 | [Local agent](packages/daemon) (`bridge-agent`) | MIT |
@@ -105,21 +118,31 @@ flowchart LR
 | [Shared protocol](packages/shared) | Apache-2.0 |
 | [Desktop app](apps/desktop) | Apache-2.0 |
 
-<a name="build-and-run-from-source"></a>
+### Technical reference
 
-[Build from source and run tests](docs/client-reference.md#build-and-run-from-source) · [Exact licensing and trademarks](LICENSE.md) · [Contributing](CONTRIBUTING.md)
+- <a name="deployment-options"></a>[Deployment options](docs/client-reference.md#deployment-options) · <a name="compared-with-running-agents-by-hand"></a>[Compared with running agents by hand](docs/client-reference.md#compared-with-running-agents-by-hand).
+- <a name="build-and-run-from-source"></a>[Build from source](docs/client-reference.md#build-and-run-from-source) · <a name="run-the-agent-against-the-hosted-service"></a>[Run a source-built agent](docs/client-reference.md#run-the-agent-against-the-hosted-service) · <a name="run-the-tests-safely"></a>[Run tests safely](docs/client-reference.md#run-the-tests-safely) · <a name="package-the-desktop-app-unsigned"></a>[Package the unsigned desktop app](docs/client-reference.md#package-the-desktop-app-unsigned).
+- [Exact licensing and trademarks](LICENSE.md) · [Contributing](CONTRIBUTING.md).
+
+<a name="safety-stated-both-ways"></a>
 
 ### Security & privacy
 
 The local agent runs as your user account without a sandbox. Hosted approvals pause recognized task text at defined gates; they **do not** inspect every command a CLI executes. Unattended CLI modes can disable their confirmation prompts. Terminal output, linked project metadata, and files or preview data you request in the browser can pass through the hosted service. Local quota checks may read vendor login credentials and query the relevant vendor.
 
-Read [what the agent sends and reads](docs/client-reference.md#what-the-agent-sends-and-reads), [permissions and sandboxing](docs/client-reference.md#permissions-and-sandboxing), [credential usage](docs/client-reference.md#other-ai-tools-credentials), and [SECURITY.md](SECURITY.md) before connecting sensitive workspaces.
+Read these before connecting sensitive workspaces:
+
+- <a name="what-the-service-holds-back"></a>[What the service holds back](docs/client-reference.md#what-the-service-holds-back) · <a name="what-the-local-agent-does"></a>[What the local agent does](docs/client-reference.md#what-the-local-agent-does).
+- <a name="what-the-agent-sends-and-reads"></a>[What the agent sends and reads](docs/client-reference.md#what-the-agent-sends-and-reads) · <a name="what-the-agent-sends-to-the-service"></a>[Data sent to the service](docs/client-reference.md#what-the-agent-sends-to-the-service).
+- <a name="permissions-and-sandboxing"></a>[Permissions and sandboxing](docs/client-reference.md#permissions-and-sandboxing) · <a name="other-ai-tools-credentials"></a>[Credential usage](docs/client-reference.md#other-ai-tools-credentials) · [SECURITY.md](SECURITY.md).
+
+<a name="more"></a>
 
 ## Join the community
 
 - [Source and contributions](CONTRIBUTING.md) — start with a focused issue and signed-off pull request.
 - [Q&A, ideas and announcements](https://github.com/Appnova-EU-OU/jerico/discussions) — share project patterns, feedback and questions.
 - [Issues](https://github.com/Appnova-EU-OU/jerico/issues) · [Releases](https://github.com/Appnova-EU-OU/jerico/releases) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md)
-- [Privacy](https://jerico.appnova.io/privacy) · [Trademark policy](TRADEMARKS.md) · [Technical reference & FAQ](docs/client-reference.md#faq)
+- [Privacy](https://jerico.appnova.io/privacy) · [Trademark policy](TRADEMARKS.md) · <a name="faq"></a>[Technical reference & FAQ](docs/client-reference.md#faq)
 
 <p align="center"><strong>AI gave you more hands. Jerico gives you control.</strong></p>
