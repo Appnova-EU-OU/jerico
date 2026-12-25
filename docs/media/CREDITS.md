@@ -7,3 +7,4 @@
 - Newspaper scraps are original editorial-style design, not a reproduction of a real newspaper. All workstream animations are illustrative; guide images are first-party example screens. Silent video.
 - The tutorials replay a synthetic demo project (Orbit Studio); names, issue numbers, models and measurements are illustrative. Recordings are educational replays, not live executions.
 - The short animated WebP tutorial previews are excerpts of the corresponding first-party MP4 recordings; full videos and original still thumbnails are unchanged.
+- GitHub-native video players use copies of these same public MP4s uploaded via GitHub attachments; the original repo MP4s are retained for downloads and archival reproduction.

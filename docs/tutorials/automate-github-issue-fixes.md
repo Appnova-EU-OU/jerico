@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 11 preview](../media/tutorials/11-automate-github-issue-fixes.webp)](../media/tutorials/11-automate-github-issue-fixes.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/11-automate-github-issue-fixes.mp4)** · 0:30 · Official short recording
+https://github.com/user-attachments/assets/f27a7151-adf5-42d6-8446-e982ebcb30f5
+
+**[Download original MP4](../media/tutorials/11-automate-github-issue-fixes.mp4)** · 0:30 · Official short recording
 
 [EN captions](../media/tutorials/11-automate-github-issue-fixes.en.vtt) · [TR captions](../media/tutorials/11-automate-github-issue-fixes.tr.vtt)
 

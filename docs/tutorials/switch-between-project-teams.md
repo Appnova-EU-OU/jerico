@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 15 preview](../media/tutorials/15-switch-between-project-teams.webp)](../media/tutorials/15-switch-between-project-teams.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/15-switch-between-project-teams.mp4)** · 0:39 · Recorded interactive demo
+https://github.com/user-attachments/assets/c4e9a24b-c8ed-43bf-951a-f487aee2caf3
+
+**[Download original MP4](../media/tutorials/15-switch-between-project-teams.mp4)** · 0:39 · Recorded interactive demo
 
 > Move between projects from the project rail, inspect each project’s teams and hand a test report to another team while the first project keeps running.
 

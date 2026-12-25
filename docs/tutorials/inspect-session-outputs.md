@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 16 preview](../media/tutorials/16-inspect-session-outputs.webp)](../media/tutorials/16-inspect-session-outputs.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/16-inspect-session-outputs.mp4)** · 0:18 · Official short recording
+https://github.com/user-attachments/assets/0db7c60f-f79a-4f64-9ff5-fc642c4d21eb
+
+**[Download original MP4](../media/tutorials/16-inspect-session-outputs.mp4)** · 0:18 · Official short recording
 
 [EN captions](../media/tutorials/16-inspect-session-outputs.en.vtt) · [TR captions](../media/tutorials/16-inspect-session-outputs.tr.vtt)
 

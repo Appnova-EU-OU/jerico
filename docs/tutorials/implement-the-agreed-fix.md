@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 06 preview](../media/tutorials/06-implement-the-agreed-fix.webp)](../media/tutorials/06-implement-the-agreed-fix.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/06-implement-the-agreed-fix.mp4)** · 1:19 · Recorded interactive demo
+https://github.com/user-attachments/assets/1afe226b-bb5b-4e30-b282-d4278361d3ee
+
+**[Download original MP4](../media/tutorials/06-implement-the-agreed-fix.mp4)** · 1:19 · Recorded interactive demo
 
 > Close the investigation, let the Orchestrator assign the approved spec to an OpenCode developer, and follow the fix from failing test to passing handoff.
 

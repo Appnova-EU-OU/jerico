@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 03 preview](../media/tutorials/03-initialize-orchestrator-blueprint.webp)](../media/tutorials/03-initialize-orchestrator-blueprint.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/03-initialize-orchestrator-blueprint.mp4)** · 1:10 · Recorded interactive demo
+https://github.com/user-attachments/assets/ec6436fd-4ad9-463b-b47c-5b40ba3a356f
+
+**[Download original MP4](../media/tutorials/03-initialize-orchestrator-blueprint.mp4)** · 1:10 · Recorded interactive demo
 
 > Start an Orchestrator session, let it read the project through Bridge, approve the Blueprint it proposes and check that a fresh session reuses it.
 

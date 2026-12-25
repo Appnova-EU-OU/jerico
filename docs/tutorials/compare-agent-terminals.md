@@ -2,9 +2,11 @@
 
 [All tutorials](README.md) · [Back to Jerico](../../README.md)
 
-[![Tutorial 01 preview](../media/tutorials/01-compare-agent-terminals.webp)](../media/tutorials/01-compare-agent-terminals.mp4)
+## Watch the tutorial
 
-**[Watch / download the MP4](../media/tutorials/01-compare-agent-terminals.mp4)** · 0:22 · Recorded interactive demo
+https://github.com/user-attachments/assets/52bf8f03-2ec3-4efd-b3d6-974963147cb6
+
+**[Download original MP4](../media/tutorials/01-compare-agent-terminals.mp4)** · 0:22 · Recorded interactive demo
 
 > Watch Codex, Claude Code and Antigravity work on the same replay bug in three recorded terminal sessions, each adding a different check.
 
