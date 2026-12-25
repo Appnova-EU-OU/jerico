@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/media/jerico-logo.png" alt="Jerico branching mark" width="72">
+  <img src="docs/media/jerico-logo.png" alt="Jerico metallic 3D branching mark" width="120">
 </p>
 <h1 align="center">Jerico</h1>
 <h3 align="center">Think like a CTO. Ship like a team.</h3>
@@ -78,17 +78,194 @@ The Windows installer may display an unknown-publisher warning; inspect the rele
 
 ## 17 guided tutorials
 
-Read all 17 complete step-by-step lessons here on GitHub, with corresponding MP4 video files in the [tutorial library](docs/tutorials/README.md). These are recorded demonstrations of the hosted interface using an illustrative project (Orbit Studio), not live evidence of current execution.
+Learn Jerico step by step without leaving GitHub. Choose a lesson title to read the complete steps, or click its preview to access the MP4. If GitHub displays a file page, choose **Download raw file**. [Browse the full tutorial library](docs/tutorials/README.md).
 
-| Start here | Investigate, fix & review | Automate & scale |
-|---|---|---|
-| [01 · Compare agent terminals](docs/tutorials/compare-agent-terminals.md) | [05 · Orchestration Clash](docs/tutorials/orchestration-clash-compare-findings.md) | [11 · Automate GitHub issues](docs/tutorials/automate-github-issue-fixes.md) |
-| [02 · Workspace, machine, project](docs/tutorials/connect-workspace-machine-project.md) | [06 · Implement agreed fix](docs/tutorials/implement-the-agreed-fix.md) | [12 · Scheduled Jira persona](docs/tutorials/prioritize-jira-with-persona.md) |
-| [03 · Blueprint](docs/tutorials/initialize-orchestrator-blueprint.md) | [07 · Review and merge PR](docs/tutorials/review-and-merge-pull-request.md) | [13 · Reusable team schema](docs/tutorials/reuse-review-team-schema.md) |
-| [04 · Inspect file changes](docs/tutorials/inspect-file-changes.md) | [08 · Event Log](docs/tutorials/resume-from-event-log.md) | [14 · Agent Clash](docs/tutorials/resolve-conflicting-agent-reports.md) |
-| | [09 · Codegraph](docs/tutorials/trace-code-with-codegraph.md) | [15 · Switch project teams](docs/tutorials/switch-between-project-teams.md) |
-| | [10 · Reconnect regression](docs/tutorials/verify-reconnect-regression.md) | [16 · Session outputs](docs/tutorials/inspect-session-outputs.md) |
-| | | [17 · iOS Simulator](docs/tutorials/control-ios-simulator.md) |
+> These are illustrative demonstrations of the invitation-only hosted interface (including the Orbit Studio demo project), not live execution. Six official short clips summarize their full lessons; eleven are recordings of the interactive replay.
+
+### Start here · 01–04
+
+<table>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/compare-agent-terminals.md">01 · Compare agent terminals</a></strong><br><br>
+      Follow Codex, Claude Code and Antigravity as they investigate the same issue.<br><br>
+      <a href="docs/media/tutorials/01-compare-agent-terminals.mp4">Watch MP4 →</a> · 0:22 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/01-compare-agent-terminals.mp4"><picture><source srcset="docs/media/tutorials/01-compare-agent-terminals.preview.webp" type="image/webp"><img src="docs/media/tutorials/01-compare-agent-terminals.webp" alt="Watch tutorial 01: Compare agent terminals" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/connect-workspace-machine-project.md">02 · Connect workspace, machine &amp; project</a></strong><br><br>
+      Create a workspace, pair your desktop agent and choose a project folder.<br><br>
+      <a href="docs/media/tutorials/02-connect-workspace-machine-project.mp4">Watch MP4 →</a> · 0:26 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/02-connect-workspace-machine-project.mp4"><picture><source srcset="docs/media/tutorials/02-connect-workspace-machine-project.preview.webp" type="image/webp"><img src="docs/media/tutorials/02-connect-workspace-machine-project.webp" alt="Watch tutorial 02: Connect workspace, machine &amp; project" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/initialize-orchestrator-blueprint.md">03 · Initialize the Orchestrator &amp; Blueprint</a></strong><br><br>
+      Start an Orchestrator session, approve context and resume from a saved Blueprint.<br><br>
+      <a href="docs/media/tutorials/03-initialize-orchestrator-blueprint.mp4">Watch MP4 →</a> · 1:10 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/03-initialize-orchestrator-blueprint.mp4"><picture><source srcset="docs/media/tutorials/03-initialize-orchestrator-blueprint.preview.webp" type="image/webp"><img src="docs/media/tutorials/03-initialize-orchestrator-blueprint.webp" alt="Watch tutorial 03: Initialize the Orchestrator &amp; Blueprint" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/inspect-file-changes.md">04 · Inspect file changes</a></strong><br><br>
+      Review modified files and compare a working diff with the main branch.<br><br>
+      <a href="docs/media/tutorials/04-inspect-file-changes.mp4">Watch MP4 →</a> · 0:14 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/04-inspect-file-changes.mp4"><picture><source srcset="docs/media/tutorials/04-inspect-file-changes.preview.webp" type="image/webp"><img src="docs/media/tutorials/04-inspect-file-changes.webp" alt="Watch tutorial 04: Inspect file changes" width="360"></picture></a>
+    </td>
+  </tr>
+</table>
+
+### Investigate, fix & review · 05–10
+
+<table>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/orchestration-clash-compare-findings.md">05 · Orchestration Clash</a></strong><br><br>
+      Compare independent findings on the same baseline before agreeing on a fix.<br><br>
+      <a href="docs/media/tutorials/05-orchestration-clash-compare-findings.mp4">Watch MP4 →</a> · 1:34 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/05-orchestration-clash-compare-findings.mp4"><picture><source srcset="docs/media/tutorials/05-orchestration-clash-compare-findings.preview.webp" type="image/webp"><img src="docs/media/tutorials/05-orchestration-clash-compare-findings.webp" alt="Watch tutorial 05: Orchestration Clash" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/implement-the-agreed-fix.md">06 · Implement the agreed fix</a></strong><br><br>
+      Hand the verified spec to a developer agent in a separate worktree.<br><br>
+      <a href="docs/media/tutorials/06-implement-the-agreed-fix.mp4">Watch MP4 →</a> · 1:19 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/06-implement-the-agreed-fix.mp4"><picture><source srcset="docs/media/tutorials/06-implement-the-agreed-fix.preview.webp" type="image/webp"><img src="docs/media/tutorials/06-implement-the-agreed-fix.webp" alt="Watch tutorial 06: Implement the agreed fix" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/review-and-merge-pull-request.md">07 · Review &amp; merge a pull request</a></strong><br><br>
+      Review the same commit independently, then ask for human merge approval.<br><br>
+      <a href="docs/media/tutorials/07-review-and-merge-pull-request.mp4">Watch MP4 →</a> · 0:52 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/07-review-and-merge-pull-request.mp4"><picture><source srcset="docs/media/tutorials/07-review-and-merge-pull-request.preview.webp" type="image/webp"><img src="docs/media/tutorials/07-review-and-merge-pull-request.webp" alt="Watch tutorial 07: Review &amp; merge a pull request" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/resume-from-event-log.md">08 · Resume from the Event Log</a></strong><br><br>
+      Recover prior decisions, evidence and the next agreed test in a fresh session.<br><br>
+      <a href="docs/media/tutorials/08-resume-from-event-log.mp4">Watch MP4 →</a> · 0:12 · Official clip
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/08-resume-from-event-log.mp4"><picture><source srcset="docs/media/tutorials/08-resume-from-event-log.preview.webp" type="image/webp"><img src="docs/media/tutorials/08-resume-from-event-log.webp" alt="Watch tutorial 08: Resume from the Event Log" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/trace-code-with-codegraph.md">09 · Trace code with Codegraph</a></strong><br><br>
+      Follow indexed symbols and callers without rereading every file.<br><br>
+      <a href="docs/media/tutorials/09-trace-code-with-codegraph.mp4">Watch MP4 →</a> · 0:14 · Official clip
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/09-trace-code-with-codegraph.mp4"><picture><source srcset="docs/media/tutorials/09-trace-code-with-codegraph.preview.webp" type="image/webp"><img src="docs/media/tutorials/09-trace-code-with-codegraph.webp" alt="Watch tutorial 09: Trace code with Codegraph" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/verify-reconnect-regression.md">10 · Verify a reconnect regression</a></strong><br><br>
+      Repeat a reconnect test and inspect its reported listener and row counts.<br><br>
+      <a href="docs/media/tutorials/10-verify-reconnect-regression.mp4">Watch MP4 →</a> · 0:32 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/10-verify-reconnect-regression.mp4"><picture><source srcset="docs/media/tutorials/10-verify-reconnect-regression.preview.webp" type="image/webp"><img src="docs/media/tutorials/10-verify-reconnect-regression.webp" alt="Watch tutorial 10: Verify a reconnect regression" width="360"></picture></a>
+    </td>
+  </tr>
+</table>
+
+### Automate & scale · 11–17
+
+<table>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/automate-github-issue-fixes.md">11 · Automate GitHub issues with Flow</a></strong><br><br>
+      Connect issue intake, verification, approval, smoke checks and a pull request.<br><br>
+      <a href="docs/media/tutorials/11-automate-github-issue-fixes.mp4">Watch MP4 →</a> · 0:30 · Official clip
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/11-automate-github-issue-fixes.mp4"><picture><source srcset="docs/media/tutorials/11-automate-github-issue-fixes.preview.webp" type="image/webp"><img src="docs/media/tutorials/11-automate-github-issue-fixes.webp" alt="Watch tutorial 11: Automate GitHub issues with Flow" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/prioritize-jira-with-persona.md">12 · Schedule a Jira persona</a></strong><br><br>
+      Configure a persona and recurring duty, then inspect its morning brief.<br><br>
+      <a href="docs/media/tutorials/12-prioritize-jira-with-persona.mp4">Watch MP4 →</a> · 0:20 · Official clip
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/12-prioritize-jira-with-persona.mp4"><picture><source srcset="docs/media/tutorials/12-prioritize-jira-with-persona.preview.webp" type="image/webp"><img src="docs/media/tutorials/12-prioritize-jira-with-persona.webp" alt="Watch tutorial 12: Schedule a Jira persona" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/reuse-review-team-schema.md">13 · Reuse a review team schema</a></strong><br><br>
+      Save agent and model choices, then apply the team to a different investigation.<br><br>
+      <a href="docs/media/tutorials/13-reuse-review-team-schema.mp4">Watch MP4 →</a> · 0:34 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/13-reuse-review-team-schema.mp4"><picture><source srcset="docs/media/tutorials/13-reuse-review-team-schema.preview.webp" type="image/webp"><img src="docs/media/tutorials/13-reuse-review-team-schema.webp" alt="Watch tutorial 13: Reuse a review team schema" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/resolve-conflicting-agent-reports.md">14 · Resolve conflicting agent reports</a></strong><br><br>
+      Compare competing hypotheses and use reproducible tests to check the fix.<br><br>
+      <a href="docs/media/tutorials/14-resolve-conflicting-agent-reports.mp4">Watch MP4 →</a> · 0:18 · Official clip
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/14-resolve-conflicting-agent-reports.mp4"><picture><source srcset="docs/media/tutorials/14-resolve-conflicting-agent-reports.preview.webp" type="image/webp"><img src="docs/media/tutorials/14-resolve-conflicting-agent-reports.webp" alt="Watch tutorial 14: Resolve conflicting agent reports" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/switch-between-project-teams.md">15 · Switch between project teams</a></strong><br><br>
+      Check another project while the original team continues its work.<br><br>
+      <a href="docs/media/tutorials/15-switch-between-project-teams.mp4">Watch MP4 →</a> · 0:39 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/15-switch-between-project-teams.mp4"><picture><source srcset="docs/media/tutorials/15-switch-between-project-teams.preview.webp" type="image/webp"><img src="docs/media/tutorials/15-switch-between-project-teams.webp" alt="Watch tutorial 15: Switch between project teams" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/inspect-session-outputs.md">16 · Inspect session outputs</a></strong><br><br>
+      Find, filter and inspect media and other files produced during sessions.<br><br>
+      <a href="docs/media/tutorials/16-inspect-session-outputs.mp4">Watch MP4 →</a> · 0:18 · Official clip
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/16-inspect-session-outputs.mp4"><picture><source srcset="docs/media/tutorials/16-inspect-session-outputs.preview.webp" type="image/webp"><img src="docs/media/tutorials/16-inspect-session-outputs.webp" alt="Watch tutorial 16: Inspect session outputs" width="360"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <strong><a href="docs/tutorials/control-ios-simulator.md">17 · Inspect an iOS Simulator interaction</a></strong><br><br>
+      Open the simulator dock and follow a recorded gallery swipe in both directions.<br><br>
+      <a href="docs/media/tutorials/17-control-ios-simulator.mp4">Watch MP4 →</a> · 0:18 · Interactive replay
+    </td>
+    <td width="50%" valign="middle">
+      <a href="docs/media/tutorials/17-control-ios-simulator.mp4"><picture><source srcset="docs/media/tutorials/17-control-ios-simulator.preview.webp" type="image/webp"><img src="docs/media/tutorials/17-control-ios-simulator.webp" alt="Watch tutorial 17: Inspect an iOS Simulator interaction" width="360"></picture></a>
+    </td>
+  </tr>
+</table>
 
 ## What runs where
 
